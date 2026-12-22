@@ -1,0 +1,19 @@
+## CSS Basics: Selectors and the Box Model
+
+```css
+p {
+    color: #333333;
+    line-height: 1.6;
+}
+.card {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-sizing: border-box;
+}
+#main-title {
+    font-size: 2rem;
+}
+```
+The Box Model consists of content, padding, border, and margin.

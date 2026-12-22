@@ -1,0 +1,17 @@
+## LaTeX Basics: Lists and Tables
+
+```latex
+\begin{itemize}
+  \item Bullet item
+\end{itemize}
+
+\begin{enumerate}
+  \item Numbered item
+\end{enumerate}
+
+\begin{tabular}{|l|c|r|}
+\hline
+Item & Qty & Price \\ \hline
+Book & 2 & \$15 \\ \hline
+\end{tabular}
+```

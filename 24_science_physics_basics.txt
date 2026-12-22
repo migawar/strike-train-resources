@@ -1,0 +1,9 @@
+## Physics Fundamentals
+
+### Classical Mechanics
+* **First Law (Inertia):** Objects remain at rest or uniform motion unless acted on by a net force.
+* **Second Law:** $F = ma$.
+* **Third Law:** Equal and opposite reaction forces.
+
+### Thermodynamics and Modern Physics
+Energy is conserved (First Law) and entropy tends to increase in isolated systems (Second Law). Maxwell unified electromagnetism; Einstein introduced Relativity ($E = mc^2$); quantum mechanics describes subatomic probabilities.

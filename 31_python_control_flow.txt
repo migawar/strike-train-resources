@@ -1,0 +1,21 @@
+## Python Basics: Control Flow and Loops
+
+```python
+score = 85
+if score >= 90:
+    print("A")
+elif score >= 75:
+    print("B")
+else:
+    print("C")
+
+for i in range(5):
+    print(f"Step {i}")
+
+count = 0
+while count < 3:
+    print("Counting:", count)
+    count += 1
+
+squares = [x ** 2 for x in range(10) if x % 2 == 0]
+```

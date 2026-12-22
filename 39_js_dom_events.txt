@@ -1,0 +1,14 @@
+## JavaScript DOM Manipulation and Events
+
+```javascript
+const title = document.querySelector("#page-title");
+title.textContent = "Updated Title";
+title.classList.add("highlight");
+
+const button = document.querySelector("#action-btn");
+button.addEventListener("click", () => {
+    const li = document.createElement("li");
+    li.textContent = "Clicked!";
+    document.querySelector("ul").appendChild(li);
+});
+```

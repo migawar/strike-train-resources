@@ -1,0 +1,9 @@
+## Cybersecurity Fundamentals
+
+### The CIA Triad
+* **Confidentiality:** Data accessible only to authorized users (encryption, access control).
+* **Integrity:** Guaranteeing data is unaltered (hashing, digital signatures).
+* **Availability:** Keeping systems accessible (DDoS protection, redundancy).
+
+### Common Threats and Practices
+Threats include phishing, malware (viruses, ransomware), SQL injection, and XSS. Best practices include MFA, timely patching, least privilege, and offline backups.

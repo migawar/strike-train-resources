@@ -1,0 +1,10 @@
+## Computer Hardware and Semiconductors
+
+### Von Neumann Architecture
+* **CPU:** Executes instructions via ALU and Control Unit.
+* **RAM:** Fast, volatile working memory.
+* **Storage (SSD/HDD):** Persistent file storage.
+* **I/O Devices:** Input and output peripherals.
+
+### Semiconductors
+Modern chips etch billions of transistors onto silicon wafers using extreme ultraviolet (EUV) photolithography. Specialized accelerators like GPUs and TPUs handle parallel AI workloads.

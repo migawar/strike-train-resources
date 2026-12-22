@@ -1,0 +1,17 @@
+## Python Basics: Functions and OOP
+
+```python
+def greet(name="World"):
+    return f"Hello, {name}!"
+
+class Book:
+    def __init__(self, title, author):
+        self.title = title
+        self.author = author
+
+    def summary(self):
+        return f"'{self.title}' by {self.author}"
+
+b = Book("Dune", "Frank Herbert")
+print(b.summary())
+```

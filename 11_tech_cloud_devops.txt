@@ -1,0 +1,9 @@
+## Cloud Computing and DevOps
+
+### Cloud Service Models
+* **IaaS:** Virtualized hardware, storage, and networking.
+* **PaaS:** Managed environments for deploying applications.
+* **SaaS:** Ready-to-use software delivered over the web.
+
+### Containers and CI/CD
+Containers (Docker) package apps with dependencies. Orchestration tools (Kubernetes) automate scaling and self-healing. CI/CD pipelines automate testing, building, and deployment.

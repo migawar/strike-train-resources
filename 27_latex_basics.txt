@@ -1,0 +1,18 @@
+## LaTeX Basics: Document Structure
+
+```latex
+\documentclass[12pt, a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+
+\title{My First LaTeX Document}
+\author{Ada Lovelace}
+\date{\today}
+
+\begin{document}
+\maketitle
+\section{Introduction}
+This has \textbf{bold}, \textit{italic}, and \underline{underlined} text.
+\end{document}
+```
+Use `\section{}`, `\subsection{}`, and `\subsubsection{}` for structure.

@@ -1,0 +1,16 @@
+## Python Basics: Syntax and Data Types
+
+```python
+name = "Alice"
+age = 17
+height = 1.68
+is_student = True
+
+print(f"{name} is {age} years old.")
+```
+
+Collections:
+* **List:** `["apple", "banana"]` (ordered, mutable)
+* **Tuple:** `(10, 20)` (ordered, immutable)
+* **Dict:** `{"name": "Bob", "score": 95}` (key-value)
+* **Set:** `{"ai", "python"}` (unique items)

@@ -1,0 +1,7 @@
+## Biology and Genetics
+
+### Cell Theory
+Cells are the basic unit of life. Prokaryotes (bacteria) lack a nucleus; eukaryotes (plants, animals, fungi) have a membrane-bound nucleus and organelles.
+
+### DNA and Evolution
+DNA is a double helix with bases A-T and C-G. Genes encode proteins. Natural selection (Darwin & Wallace) explains how beneficial heritable traits spread over generations.

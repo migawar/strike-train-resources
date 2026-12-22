@@ -1,0 +1,11 @@
+## LaTeX Basics: Mathematical Typesetting
+
+Inline math uses `$E = mc^2$`. Display math uses `\[ ... \]`:
+
+```latex
+\[
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+\]
+```
+
+Common commands: `\frac{a}{b}`, `x^2`, `a_i`, `\sum_{i=1}^{n} i`, `\int_{0}^{\infty} e^{-x}\,dx`, Greek letters (`\alpha`, `\beta`, `\Delta`), and matrices (`pmatrix`).

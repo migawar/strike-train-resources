@@ -1,0 +1,12 @@
+## Python Basics: Files and Standard Library
+
+```python
+with open("notes.txt", "w", encoding="utf-8") as f:
+    f.write("Hello from Python!\n")
+
+with open("notes.txt", "r", encoding="utf-8") as f:
+    content = f.read()
+    print(content)
+```
+
+Useful standard modules: `math`, `random`, `json`, `datetime`, and `pathlib`.

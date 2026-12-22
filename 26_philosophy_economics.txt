@@ -1,0 +1,12 @@
+## Philosophy and Economics Basics
+
+### Philosophy Branches
+* **Epistemology:** Theory of knowledge.
+* **Ethics:** Right and wrong behavior.
+* **Logic:** Valid reasoning.
+* **Metaphysics:** Nature of reality.
+
+### Economic Concepts
+* **Supply and Demand:** Price balances quantity wanted and offered.
+* **Opportunity Cost:** Value of the next best foregone alternative.
+* **Inflation & GDP:** Rising price levels and total monetary output of finished goods/services.

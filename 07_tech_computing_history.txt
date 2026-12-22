@@ -1,0 +1,12 @@
+## History of Computing
+
+### Early Mechanical Concepts
+In the 19th century, Charles Babbage designed the Analytical Engine. Ada Lovelace wrote an algorithm for it, making her the world's first computer programmer.
+
+### The Electronic Era
+* **1940s:** Vacuum-tube machines like ENIAC performed rapid calculations.
+* **1947:** The transistor revolutionized electronics, making computers smaller and faster.
+* **1958–1971:** The integrated circuit and microprocessor enabled personal computers.
+
+### Modern Computing
+In the 1970s–1980s, personal computers entered homes and offices. Today, smartphones carry billions of transistors, surpassing room-sized supercomputers of past decades.

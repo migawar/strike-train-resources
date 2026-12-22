@@ -1,0 +1,9 @@
+## Artificial Intelligence and Machine Learning
+
+### Machine Learning Paradigms
+* **Supervised Learning:** Training on labeled input-output pairs (e.g., classification).
+* **Unsupervised Learning:** Finding hidden patterns in unlabeled data (e.g., clustering).
+* **Reinforcement Learning:** Training agents via rewards and penalties in an environment.
+
+### Deep Learning and Transformers
+Modern AI relies on deep neural networks. Introduced in 2017, the **Transformer architecture** uses self-attention mechanisms to process sequences in parallel, enabling Large Language Models (LLMs).

@@ -1,0 +1,14 @@
+## Asynchronous JavaScript and Fetch API
+
+```javascript
+async function loadUserData(url) {
+    try {
+        const response = await fetch(url);
+        if (!response.ok) throw new Error(`Status: ${response.status}`);
+        return await response.json();
+    } catch (error) {
+        console.error("Fetch failed:", error);
+    }
+}
+```
+Use `JSON.stringify(obj)` and `JSON.parse(str)` to convert between objects and JSON strings.

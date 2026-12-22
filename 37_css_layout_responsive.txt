@@ -1,0 +1,20 @@
+## CSS Layout: Flexbox, Grid, and Media Queries
+
+```css
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .navbar { flex-direction: column; }
+}
+```

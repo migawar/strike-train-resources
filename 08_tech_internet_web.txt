@@ -1,0 +1,13 @@
+## The Internet and the World Wide Web
+
+### ARPANET to TCP/IP
+The internet began in the late 1960s as ARPANET. In the 1970s, Vint Cerf and Bob Kahn developed TCP/IP, enabling different networks to communicate seamlessly.
+
+### The World Wide Web
+In 1989, Tim Berners-Lee invented the World Wide Web at CERN, combining:
+* **HTML:** HyperText Markup Language for structuring web pages.
+* **HTTP:** HyperText Transfer Protocol for transferring documents.
+* **URL:** Uniform Resource Locator for identifying resources.
+
+### Web Evolution
+From static Web 1.0 pages to interactive Web 2.0 platforms, cloud apps, mobile-first design, and real-time APIs.

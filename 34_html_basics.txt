@@ -1,0 +1,25 @@
+## HTML Basics: Structure and Semantic Tags
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Page</title>
+</head>
+<body>
+    <header>
+        <h2>Welcome</h2>
+        <nav><a href="#about">About</a></nav>
+    </header>
+    <main>
+        <section id="about">
+            <h3>About</h3>
+            <p>Semantic HTML improves accessibility.</p>
+        </section>
+    </main>
+    <footer><p>2026</p></footer>
+</body>
+</html>
+```

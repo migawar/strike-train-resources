@@ -1,0 +1,9 @@
+## Databases and Data Storage
+
+### Relational Databases (SQL)
+Store data in structured tables with rows and columns, connected by primary and foreign keys, emphasizing **ACID** properties (PostgreSQL, MySQL, SQLite).
+
+### Non-Relational Databases (NoSQL)
+* **Document Stores:** JSON-like documents (MongoDB).
+* **Key-Value Stores:** Ultra-fast caching (Redis).
+* **Graph Databases:** Interconnected relationships (Neo4j).

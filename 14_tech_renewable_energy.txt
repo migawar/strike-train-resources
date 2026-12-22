@@ -1,0 +1,7 @@
+## Renewable Energy and Green Technology
+
+### Solar and Wind
+Photovoltaic solar cells convert sunlight directly into electricity. Wind turbines convert kinetic air energy into electrical power onshore and offshore.
+
+### Storage and Low-Carbon Alternatives
+Lithium-ion batteries and pumped hydro balance intermittent supply. Nuclear fission provides low-carbon baseload power, while green hydrogen targets heavy industry and aviation.
