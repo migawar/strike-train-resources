@@ -1,2 +1,41 @@
-## The Big Bang
-Scientists have a theory that there was a 'Big Bang' that created everything.
+## 1. Prehistory and the Dawn of Humanity (c. 300,000 BCE – 3000 BCE)
+* **Emergence of Homo Sapiens:** Anatomically modern humans appeared in Africa around 300,000 years ago and gradually migrated across the globe, outcompeting other hominids like Neanderthals.
+* **The Cognitive Revolution:** Around 70,000 years ago, advances in language and abstract thought allowed humans to cooperate in larger groups, create myths, and develop complex cultures.
+* **The Neolithic (Agricultural) Revolution (c. 10,000 BCE):** Humans shifted from nomadic hunter-gatherer lifestyles to settled farming communities. Domesticating plants and animals led to food surpluses, permanent villages, population growth, and early social hierarchies.
+
+## 2. Ancient Civilizations (c. 3000 BCE – 500 CE)
+* **Mesopotamia and Egypt:** The first major civilizations arose in fertile river valleys (Tigris-Euphrates and Nile). Key innovations included writing (cuneiform and hieroglyphics), the wheel, monumental architecture (pyramids, ziggurats), and early legal systems like the Code of Hammurabi.
+* **The Indus Valley and Ancient China:** Sophisticated urban planning emerged in South Asia (Mohenjo-Daro), while early Chinese dynasties (Shang, Zhou) laid the foundations for East Asian culture, silk production, and philosophies like Confucianism and Daoism.
+* **Classical Greece:** City-states like Athens and Sparta pioneered democracy, Western philosophy (Socrates, Plato, Aristotle), theater, and foundational mathematics and science.
+* **The Roman Empire:** Rome built a vast Mediterranean empire united by law, Latin, advanced engineering (roads, aqueducts), and military organization. Its eventual decline shaped medieval Europe.
+* **World Religions:** Hinduism, Buddhism, Judaism, Christianity, and later Islam formed core moral, cultural, and political frameworks across Eurasia and North Africa.
+* **The Silk Road:** A vast network of trade routes connected East Asia to the Mediterranean, spreading not only silk and spices, but also technologies (paper, gunpowder), religions, and diseases.
+
+## 3. The Post-Classical Era / Middle Ages (c. 500 CE – 1500 CE)
+* **The Islamic Golden Age:** Caliphates spanning the Middle East, North Africa, and Spain preserved classical Greek knowledge and made major breakthroughs in algebra, astronomy, medicine, and optics.
+* **Feudal Europe:** Following the fall of the Western Roman Empire, Europe fragmented into decentralized feudal kingdoms dominated by the Catholic Church.
+* **The Crusades:** A series of religious wars between European Christians and Muslims over the Holy Land that inadvertently revived long-distance trade and cultural exchange.
+* **The Mongol Empire:** Under Genghis Khan and his successors, the Mongols conquered the largest contiguous land empire in history, stabilizing Eurasian trade (Pax Mongolica) while inadvertently facilitating the spread of the Black Death.
+* **The Black Death (1347–1351):** Bubonic plague killed an estimated 30–50% of Europe's population, accelerating social mobility, weakening feudalism, and shifting labor dynamics.
+* **Pre-Columbian Americas:** Powerful empires like the Maya, Aztec, and Inca developed complex cities, astronomy, road networks, and agricultural systems independently of the Old World.
+
+## 4. The Early Modern Period (c. 1500 – 1750)
+* **The Renaissance:** A cultural rebirth in Europe sparked by rediscovered classical texts, emphasizing humanism, art (Leonardo da Vinci, Michelangelo), and empirical observation.
+* **The Printing Press (c. 1440):** Johannes Gutenberg's movable-type press democratized knowledge, dramatically increasing literacy and enabling rapid spread of new ideas.
+* **The Protestant Reformation:** Initiated by Martin Luther in 1517, it broke the religious monopoly of the Catholic Church and triggered profound political and cultural shifts across Europe.
+* **The Age of Exploration and Columbian Exchange:** European voyages connected the Old and New Worlds. While global trade boomed, it also led to devastating diseases for Indigenous Americans, European colonization, and the brutal transatlantic slave trade.
+* **The Scientific Revolution:** Thinkers like Copernicus, Galileo, Kepler, and Newton established the scientific method, replacing dogma with observation, experimentation, and mathematical laws.
+
+## 5. The Age of Revolutions and Industry (c. 1750 – 1914)
+* **The Enlightenment:** Philosophers (Locke, Voltaire, Rousseau) championed reason, individual rights, and social contracts, inspiring modern democratic governance.
+* **Political Revolutions:** The American (1776), French (1789), and Haitian (1791) Revolutions overthrew monarchies and colonial systems, spreading ideals of liberty, equality, and nationalism.
+* **The Industrial Revolution:** Starting in Britain, the shift from manual labor to steam-powered machines and factories transformed economies, urbanization, transportation (railroads, steamships), and daily life.
+* **Imperialism:** Industrialized powers competed for raw materials and markets, colonizing vast territories in Africa (Scramble for Africa) and Asia, reshaping global borders and power dynamics.
+
+## 6. The Modern Era (1914 – Present)
+* **World War I (1914–1918):** Triggered by nationalism, alliances, and imperialism, this mechanized conflict shattered European empires and set the stage for future instability.
+* **The Interwar Period & Rise of Totalitarianism:** The Great Depression fueled economic despair, enabling the rise of fascist regimes (Nazi Germany, Fascist Italy) and totalitarian communism (Stalin's Soviet Union).
+* **World War II (1939–1945):** The deadliest conflict in history, marked by the Holocaust and ending with the first use of atomic weapons. It led to the creation of the United Nations to prevent future global wars.
+* **The Cold War (1947–1991):** A geopolitical standoff between the capitalist United States and the communist Soviet Union. It drove the Space Race, proxy wars, nuclear proliferation, and ended with the collapse of the USSR.
+* **Decolonization:** Following WWII, nations across Asia, Africa, and the Middle East gained independence from European colonial powers.
+* **The Digital Revolution and Globalization:** The invention of computers, the internet, and smartphones transformed global communication, commerce, and science, creating an interconnected modern world facing shared challenges like climate change and rapid advancements in artificial intelligence.
